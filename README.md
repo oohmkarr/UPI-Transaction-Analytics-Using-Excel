@@ -102,6 +102,4 @@ upi_banks [bank_id] ──► upi_users [bank_id]
 ## 👤 Author
 **Omkar Rajesh Shirsat**  
 M.Sc. Big Data Analytics, St. Xavier's College (Autonomous), Mumbai
-````[cite: 103, 104, 105, 106, 107, 108, 109, 110]
 
-Would you also like me to generate **mock interview questions** or a **short resume/LinkedIn blurb** for this UPI project?
